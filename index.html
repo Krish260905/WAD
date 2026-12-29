@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Form</title>
+</head>
+<body>
+
+  <header>
+    <h1>WAD</h1>
+    <p>Form to contact world's best leaders</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a> |
+    <a href="#articles">Articles</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <hr>
+
+  <main>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>this is a confidential form so don't leak it.</p>
+    </section>
+
+    <section id="articles">
+      <h2>Articles</h2>
+
+      <article>
+        <h3>Who are we</h3>
+        <p>We are not obligated to disclose our identity. This is a gamble for you to trust us and test your luck.</p>
+      </article>
+
+      <article>
+        <h3>Question Placeholder</h3>
+        <p>A very long answer that don't seem too suspicious.</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Test your luck station</h2>
+
+      <form>
+        <p>
+          <label for="name">How your parents call you:</label><br>
+          <input type="text" id="name" name="name" minlength="3" required>
+        </p>
+
+        <p>
+          <label for="email">Address where you get mails:</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+          <label for="mobile">How your friends can contact:</label><br>
+          <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" required>
+        </p>
+
+        <p>
+          <label for="dob">Date of Birth:</label><br>
+          <input type="date" id="dob" name="dob" required>
+        </p>
+
+        <p>
+          Gender:<br>
+          <input type="radio" id="male" name="gender" value="male" required>
+          <label for="male">Male</label>
+
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Female</label>
+
+          <input type="radio" id="other" name="gender" value="other">
+          <label for="other">Other</label>
+        </p>
+
+        <p>
+          <button type="submit">Click me, I will work</button>
+          <button type="reset">I will wipe everything</button>
+        </p>
+      </form>
+    </section>
+
+  </main>
+
+  <aside>
+    <h2>Useful Links</h2>
+    <ul>
+      <li><a href="github.com/vyeos">A good person's github</a></li>
+      <li><a href="vyeos.vercel.app">Same person's website</a></li>
+    </ul>
+  </aside>
+
+  <hr>
+
+  <footer>
+    <p>Shhhh.... This is our secret.</p>
+  </footer>
+
+</body>
+</html>
